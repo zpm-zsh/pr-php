@@ -28,7 +28,7 @@
       "description": "Inside a PHP project: symbol and version.",
       "sample": [
         {
-          "text": " {PR_PHP_SYMBOL} 8.3.1",
+          "text": "{PR_PHP_SYMBOL} 8.3.1",
           "style": [
             "violet",
             "bold"

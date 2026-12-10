@@ -6,6 +6,7 @@
 : ${PR_PHP_SYMBOL:=''}
 
 if (( $+functions[zpm] )); then
+  zpm load zpm-zsh/colors
   zpm load zpm-zsh/helpers
 fi
 
