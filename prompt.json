@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-php",
+  "name": "PHP",
+  "description": "PHP version, shown inside a PHP project (composer.json or index.php).",
+  "target": "segment",
+  "variable": "pr_php",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors",
+      "zpm-zsh/helpers"
+    ],
+    "commands": [
+      "php"
+    ]
+  },
+  "settings": {
+    "PR_PHP_SYMBOL": {
+      "type": "string",
+      "default": "",
+      "description": "Symbol before the PHP version."
+    }
+  },
+  "variants": [
+    {
+      "id": "version",
+      "description": "Inside a PHP project: symbol and version.",
+      "sample": [
+        {
+          "text": "{PR_PHP_SYMBOL} 8.3.1",
+          "style": [
+            "violet",
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hidden",
+      "description": "Not a PHP project, or php is not installed.",
+      "sample": []
+    }
+  ]
+}

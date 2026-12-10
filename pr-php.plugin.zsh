@@ -6,6 +6,7 @@
 : ${PR_PHP_SYMBOL:=''}
 
 if (( $+functions[zpm] )); then
+  zpm load zpm-zsh/colors
   zpm load zpm-zsh/helpers
 fi
 
@@ -28,7 +29,7 @@ function _pr_php() {
     _pr_php_key=$key
   fi
 
-  pr_php=" %{${c[violet]}${c[bold]}%}${PR_PHP_SYMBOL}%{${c[reset]}%} %{${c[violet]}${c[bold]}%}$_pr_php_version%{${c[reset]}%}"
+  pr_php=" %{${c[violet]}${c[bold]}%}${PR_PHP_SYMBOL//\%/%%}%{${c[reset]}%} %{${c[violet]}${c[bold]}%}$_pr_php_version%{${c[reset]}%}"
 }
 
 autoload -Uz add-zsh-hook
