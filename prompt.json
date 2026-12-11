@@ -26,6 +26,9 @@
     {
       "id": "version",
       "description": "Inside a PHP project: symbol and version.",
+      "when": {
+        "projects": "php"
+      },
       "sample": [
         {
           "text": "{PR_PHP_SYMBOL} 8.3.1",
